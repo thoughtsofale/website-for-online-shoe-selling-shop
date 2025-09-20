@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Shoes - Checkout</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="checkout.js" defer></script>
+  <script src="checkout.js" defer></script>
+
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Dream Shoes</div>
+    <a href="index.html" class="back-link">&#8592; Back to Shop</a>
+  </header>
+
+  <main class="checkout-container">
+    <h1>Checkout</h1>
+
+    <div class="checkout-product">
+      <img id="checkout-product-img" src="" alt="Selected Shoe">
+      <div>
+        <h2 id="checkout-product-name"></h2>
+        <p id="checkout-product-price"></p>
+        <p>Size: <span id="checkout-product-size"></span></p>
+        <p>Quantity: <span id="checkout-product-quantity"></span></p>
+      </div>
+    </div>
+
+    <form id="checkout-form">
+      <h2>Your Information</h2>
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Phone:</label>
+      <input type="tel" name="phone" required>
+
+      <label>Address:</label>
+      <textarea name="address" rows="3" required></textarea>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Payment Method:</label>
+      <select name="payment">
+        <option value="cod">Cash on Delivery</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="easypaisa">EasyPaisa</option>
+      </select>
+
+      <button type="submit" class="buy-button">Confirm Order</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="product-detail.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Dream Shoes - Product Details</h1>
+  </header>
+
+  <main id="product-details">
+    <img id="product-img" src="" alt="Shoe Image" />
+    <h2 id="product-name"></h2>
+    <p id="product-price"></p>
+
+    <label>Size:
+      <select id="product-size">
+        <option value="">Select Size</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+      </select>
+    </label>
+
+    <label>Quantity:
+      <input type="number" id="product-quantity" min="1" value="1" />
+    </label>
+
+    <button id="buy-now-btn">Buy It</button>
+  </main>
+</body>
+</html>
